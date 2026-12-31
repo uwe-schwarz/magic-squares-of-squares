@@ -45,8 +45,9 @@ seven incident roots alone. For full grids, [the two pairs of
 opposite sides](three-fifths.md) improve the exponent to $3/5$.
 The [surface estimate](../surface-approach/salberger.md)
 lowers it to $3/8$.
-Counting instead by the [least root](least.md) still gives
-$5/8$, even for seven roots without the two remaining midpoints.
+Counting instead by the [least root](least.md) gives $5/8$
+for seven roots and [a separate argument](../surface-approach/least.md)
+gives $3/5$ for full grids.
 
 There are also height bounds with an **arbitrary cofactor**.
 For $x=Mp^kq^\ell$, with $p,q$ distinct and prime to $M$,

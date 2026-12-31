@@ -25,6 +25,9 @@ The [global determinant method](salberger.md) gives at most
 $O_\epsilon(Y^{3/8+\epsilon})$ primitive proper grids with center
 root at most $Y$. This uses the section calculation below and a
 [direct argument for rational curves through degree five](quartics.md).
+When only the **least** root is bounded by $Y$, the
+[graph of the three ratios](least.md) gives
+$O_\epsilon(Y^{3/5+\epsilon})$ primitive grids.
 
 ## Results
 

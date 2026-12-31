@@ -99,5 +99,6 @@ in the curve.
 
 Adding the points off the curves proves the theorem. The
 [seven-root count](../three-squarefree-two/least.md) still
-applies when only the least root is bounded. The surface
-argument here uses all nine roots.
+applies when only the least root is bounded. For that height,
+[the graph of the ratios](least.md) exploits the two additional
+midpoints to improve on the seven-root estimate.

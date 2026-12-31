@@ -22,7 +22,10 @@ The two missing midpoint roots are determined by the four corners
 and every common prime of the seven roots divides both missing
 roots. Thus the number of primitive grids with **least entry**
 at most $M$ is at most $M^{5/16}\mathcal B(M)$, with no cutoff
-on the center. For comparison, bounding the **greatest entry**
+on the center. The [ratio height](ratio-height.md) and
+[graph of the ratios](../surface-approach/least.md) improve
+this to $M^{3/10}\mathcal B(M)$ for full grids.
+For comparison, bounding the **greatest entry**
 by $M$ gives [the exponent $3/16$](../surface-approach/salberger.md).
 
 ## 1. Polynomial size suffices

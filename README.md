@@ -82,9 +82,11 @@ through that corner in coefficient order. For full grids the
 [global determinant method](research/surface-approach/salberger.md)
 gives **$O_\epsilon(Y^{3/8+\epsilon})$** with center root at most
 $Y$, or with either larger side-midpoint root at most $Y$.
-Using the [least root as height](research/three-squarefree-two/least.md)
-still gives $5/8$. Equivalently, the count with least **entry**
-at most $M$ is $O_\epsilon(M^{5/16+\epsilon})$.
+If only the least root is bounded by $Y$, we obtain $5/8$ for
+[seven roots](research/three-squarefree-two/least.md) and **$3/5$**
+for [all nine](research/surface-approach/least.md). Thus the count
+of primitive grids with least **entry** at most $M$ is
+$O_\epsilon(M^{3/10+\epsilon})$.
 These counting bounds are independent of the general height bound.
 
 For all four side midpoints, [the product of their roots](research/three-primitive-characters/all-gcds.md)
