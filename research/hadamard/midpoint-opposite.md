@@ -17,6 +17,15 @@ root gcds at $1\pm a$ is nonsquare.
 The [next four intervals](midpoint-sectors.md) extend the range through
 $5k/7$. The [steep interval](midpoint-steep.md) also covers
 all $5k/7<\delta m<k$ in the orientation of §1.
+The [seventh interval](midpoint-seven.md) and
+[signed-root bounds](midpoint-far.md) together extend the
+two-sided range to $0<|m|\le3k/4$.
+The [next three intervals](midpoint-nine.md) extend the two-sided
+range further to $0<|m|\le9k/11$ for both signs of $\delta$.
+The [eleventh interval](midpoint-eleven.md) and its
+[remaining boundary](midpoint-endpoint.md) reach $5k/6$.
+The [twelfth interval](midpoint-twelve.md) gives
+$0<|m|\le11k/13$, including both endpoints.
 For $m=0$ see the earlier proofs for
 [one orientation](split-y-13.md) and [the other](split-y-31.md).
 For equal endpoint signs see [the companion calculation](midpoint-equal.md).

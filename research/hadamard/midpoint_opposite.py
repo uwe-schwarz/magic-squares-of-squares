@@ -25,10 +25,10 @@ CASES = (
 
 
 @lru_cache(None)
-def basis(delta, sign, cap):
+def basis(delta, sign, cap, stride=1):
     # The series variables stand for the squares of the local parameters.
     mon, _ = ring(cap, total=True)
-    a, b = mon(1), mon(0, 1)
+    a, b = mon(1), mon(0, stride)
     h = a * b
     K = 1 + 6 * h**2 + h**4
     Y = delta * (K + 4 * a**2 * (1 + b**4)) ** HALF
@@ -54,7 +54,10 @@ def basis(delta, sign, cap):
     return [[mon(), Y, S, V, *real], [mon(), Y, Sc, Vc, *real]]
 
 
-def check_local(coeff, delta, sign, rays, lead, step=4):
+def check_local(coeff, delta, sign, rays, lead, step=4, stride=1):
+    # The second series variable can carry any positive weight common
+    # to the two rays as a lower bound.
+    assert 1 <= stride <= min(v for _, v, _ in rays)
     if delta == 1:
         offsets = (
             ((0, 0), (0, 0), (0, 0), (0, 0), (3, 5), (4, 4), (5, 3)),
@@ -71,11 +74,12 @@ def check_local(coeff, delta, sign, rays, lead, step=4):
         shifted.append((j - i - x, j - (delta + 1) * i - y, k, m, c))
     need = max(g - u * i - v * j for i, j, *_ in shifted for u, v, g in rays)
     cap = max(0, need // 2)
-    B = basis(delta, sign, cap)
+    B = basis(delta, sign, cap, stride)
     value = defaultdict(int)
     for i, j, k, m, c in shifted:
         for (r, s, _), a in B[k][m].items():
-            x, y = i + 2 * r, j + 2 * s
+            assert s % stride == 0
+            x, y = i + 2 * r, j + 2 * (s // stride)
             if any(u * x + v * y <= g for u, v, g in rays):
                 value[x, y] += c * a
     for (x, y), a in value.items():
