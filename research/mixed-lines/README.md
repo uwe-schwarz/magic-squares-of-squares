@@ -21,6 +21,10 @@ and $k,j\ge21$. The proof uses the earlier
 The final steps first treat [the remaining side slopes](mixed_side_tail.md)
 and then [the remaining diagonal slopes](mixed_individual.md).
 
+Keeping different orders at the two primes gives the
+[stronger side bound](mixed_twenty_one.md) $k>21g$.
+Together with $j>20h$ this gives $k+j\ge43$.
+
 The [one-twelfth bound](mixed_twelfth.md) supplies the initial
 rectangles, both series expansions and the finite trace tests.
 The [second set of rectangles](mixed_double_change.md) uses odd
@@ -30,7 +34,7 @@ roots of the full grid.
 
 ## Reproduction
 
-Run all ten checks from the repository root with standard Python
+Run all eleven checks from the repository root with standard Python
 3.9 or later and assertions enabled. Each note gives the expected
 output. All coefficient files are included.
 
@@ -45,4 +49,5 @@ python3 -B research/mixed-lines/mixed_diagonal.py
 python3 -B research/mixed-lines/mixed_high_diagonal.py
 python3 -B research/mixed-lines/mixed_side_tail.py
 python3 -B research/mixed-lines/mixed_individual.py
+python3 -B research/mixed-lines/mixed_twenty_one.py
 ~~~
