@@ -52,17 +52,16 @@ $$
 $$
 More generally, for every two-prime root $x=c$ or $d$,
 $$
-                 \boxed{\max(k,\ell)\ge21,\qquad k+\ell\ge42.}
+                 \boxed{\max(k,\ell)\ge22,\qquad k+\ell\ge43.}
 $$
-When **both** primes occur in the three gcds, $k+\ell\ge42$.
-Here is the breakdown with $p^g,q^h$ the shared powers.
+When **both** primes occur in the three gcds, write $p^g,q^h$
+for the shared powers. In the mixed row the side comes first.
 
 | Shared powers | Proven restriction | Lower bound for $k+\ell$ |
 |---|---|---:|
-| [Same side](../partial-double-support/side-slopes/high.md) | $\max(g/k,h/\ell)<1/20$ | 42 |
-| [Same diagonal](../partial-double-support/diagonal-strips.md) | $\max(g/k,h/\ell)<1/20$ | 42 |
+| [Same side or same diagonal](../partial-double-support/common-interval.md) | $\max(g/k,h/\ell)<1/20$, $\min(g/k,h/\ell)<1/64$ | 86 |
 | [Different sides](../asymmetric-sides/) | $\max(g/k,h/\ell)<1/42$ | 86 |
-| [A side and a diagonal](../mixed-lines/) | $\max(g/k,h/\ell)<1/20$ | 42 |
+| [A side and a diagonal](../mixed-lines/mixed_twenty_one.md) | $g/k<1/21$, $h/\ell<1/20$ | 43 |
 
 For different sides the [one-change exclusion](../asymmetric-sides/one-change.md)
 forces two changes. The [combined interval](../asymmetric-sides/two-change-interval.md)
@@ -76,12 +75,15 @@ with the shared side first. Agreement of the two sides is
 [excluded](../side-diagonal/agreement-12.md). If the primitive
 side and diagonal agree, then [the slope bounds](../side-diagonal/)
 give $k>175g$ and $\ell>56h$, hence $k+\ell\ge233$.
-In each other case with both primes shared the two exponents
-are at least 21.
-Thus equality at 42 requires $(k,\ell)=(21,21)$ and
-$g=h=1$, with at least one of the two powers shared on
-the diagonal or both on the same side. These are necessary
-conditions only.
+
+There are only two possibilities for equality at 43, up to
+exchanging the primes.
+
+* Only the diagonal shares a prime, with $g=1$ and $(k,\ell)=(42,1)$.
+* The shared side and diagonal agree, with $g=h=1$ and
+  $(k,\ell)=(22,21)$, respectively.
+
+These are necessary conditions. Neither pattern gives a known grid.
 
 ## When the opposite corner is coprime
 

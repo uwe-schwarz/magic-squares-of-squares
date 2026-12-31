@@ -38,7 +38,8 @@ $$
 on [a side](side-slopes/high.md) and on
 [the diagonal](diagonal-strips.md). These arguments handle an
 unbounded slope by proving that entire coefficient series vanish.
-In particular $k,l\ge21$.
+In particular $k,l\ge21$. A [further interval](common-interval.md)
+gives $\min(e/k,f/l)<1/64$ and hence $k+l\ge86$.
 
 For a side the [uniform bound](../double-series/height.md)
 is $\log\log x<600$, even if only the seven incident roots are

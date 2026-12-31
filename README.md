@@ -55,10 +55,14 @@ each have at least three prime factors counted with multiplicity.
 If either has just two distinct primes, it must share a prime
 with another of the four roots. [Neither prime power can be
 shared in full](research/progression-extension/no-whole-power.md).
-In that case it has [at least 42 prime factors with multiplicity](research/progression-extension/no-whole-power.md#two-consequences-for-multiplicities).
+In that case it has [at least 43 prime factors with multiplicity](research/progression-extension/no-whole-power.md#two-consequences-for-multiplicities).
+Equality leaves only the exponent pairs $(42,1)$ and $(22,21)$,
+up to exchange.
 A [two-exponent argument](research/single-side/lifts.md)
 rules out sharing just one prime with a neighboring corner.
 If one exponent is 1, the other is [at least 42](research/diagonal-series/forty.md).
+If both are shared on the same line, [one exponent is at least
+65 and the other at least 21](research/partial-double-support/common-interval.md).
 If the two primes are shared on different sides in coefficient
 order, [both exponents are at least 43](research/asymmetric-sides/)
 and $x<10^{6800}$.

@@ -22,9 +22,10 @@ must occur **partly** in one of its three progression gcds.
 Moreover, [neither prime power can occur in full](no-whole-power.md).
 Thus both primes still divide the quotient by all three gcds.
 For such a root the [sum of the two exponents](no-whole-power.md#two-consequences-for-multiplicities)
-is at least **42**. If only one prime is shared, it must occur
-[on the diagonal](../single-side/lifts.md), and the sum is
-[at least 43](../diagonal-series/forty.md).
+is at least **43**. Equality leaves only the pairs $(42,1)$ and
+$(22,21)$ up to exchange. If only one prime is shared, it must
+occur [on the diagonal](../single-side/lifts.md), with
+[exponent at least 42 in the root](../diagonal-series/forty.md).
 There is now [an effective upper bound](two-prime-height.md)
 $\log\log x<780$ for all remaining ways of sharing primes, including
 arbitrary unequal exponents. This does not decide existence.
@@ -87,9 +88,10 @@ opposite. The following restrictions concern the remaining cases.
   at most six fifths of the smaller.
   The [three sign cases](two-prime-height.md#2-the-mixed-case)
   together cover **all** ratios. Both shares must be
-  [below one twentieth](../mixed-lines/). Agreement of the two
-  sides is [excluded](../side-diagonal/agreement-12.md). If the
-  primitive side and the diagonal agree, the stronger bounds
+  [below one twentieth](../mixed-lines/), and the
+  [side share is below one twenty-first](../mixed-lines/mixed_twenty_one.md).
+  Agreement of the two sides is [excluded](../side-diagonal/agreement-12.md).
+  If the primitive side and diagonal agree, the stronger bounds
   [$k>175g$ and $\ell>56h$](../side-diagonal/) give $k+\ell\ge233$.
 * With only one nontrivial gcd, a side carrying just $p^g$ obeys
   [two exponent inequalities](partial-side.md). The
@@ -112,6 +114,7 @@ opposite. The following restrictions concern the remaining cases.
   both shares are below one twentieth, whether on
   [a side](../partial-double-support/side-slopes/high.md) or
   [a diagonal](../partial-double-support/diagonal-strips.md).
+  In either case [one share is below $1/64$](../partial-double-support/common-interval.md).
   On a side we then have [a bound of $\log\log x<600$](../double-series/height.md)
   using just seven roots. On a diagonal the [two evaluation points](../diagonal-jets/quotient.md)
   give $\log\log x<780$ with one more midpoint. This covers
