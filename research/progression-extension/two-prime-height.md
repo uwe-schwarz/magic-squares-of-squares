@@ -53,15 +53,15 @@ one is impossible by a further application of its height bound.
 | $(1,1,A)$ | $500$ | [Single diagonal](../single-height/) |
 | $(AB,1,1)$ | $600$ | [Two primes on one side](../double-series/height.md) |
 | $(1,1,AB)$ | $780$ | [Two primes on one diagonal](../diagonal-jets/quotient.md) |
-| $(A,B,1)$ | $68$ | [Weighted estimates for four Padé rows](../asymmetric-sides/weighted-height.md) |
+| $(A,B,1)$ | $10$ | [Combined interval](../asymmetric-sides/two-change-interval.md) |
 | $(A,1,B)$ | $780$ | [All three choices of agreeing pair](#2-the-mixed-case) |
 
 The fourth row takes $A\ge B$ by relabeling the primes.
-The fifth row uses Christian's (keeperxy) bound $x<10^{10^{29}}$
-and $29\log 10+\log\log10<68$. Also, the
+The fifth row uses Christian's (keeperxy) bound $x<10^{6800}$
+and $\log(6800\log 10)<10$. Also, the
 [one-change exclusion](../asymmetric-sides/one-change.md)
-forces agreement of the sides with one another. Each result uses only the seven roots on
-the three progressions after the pattern is known. An
+forces agreement of the sides with one another. Both arguments
+in this row use only the seven incident roots. An
 [independent estimate](../asymmetric-sides/height.md) gives
 $\log\log x<10^{10}$ in that row, so even without the sharper
 estimate the same argument proves effective finiteness.
@@ -103,3 +103,12 @@ The second and third rows require a bound on just one specified
 ratio in their first ranges. In the other ranges an approximation
 at a single prime suffices, with an explicit denominator estimate
 at the other prime. This completes the mixed row and the theorem.
+
+For the full grid there are now sharper conclusions in these
+two rows. The [side congruence test](../side-diagonal/agreement-12.md)
+excludes agreement of lines 1 and 2. For agreement of 2 and 3,
+the [simultaneous test](../side-diagonal/agreement_23_range.md)
+gives $B>2^{39}$, $m<2\cdot10^6$ and $\log\log x<22$.
+The [diagonal estimate](../mixed-lines/mixed_diagonal_56.md)
+and [alternating height inequality](../side-diagonal/agreement_23_ratio.md)
+also give $m>56$ and $k/g>175$.

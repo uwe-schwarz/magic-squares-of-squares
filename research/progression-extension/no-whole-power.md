@@ -61,13 +61,23 @@ Here is the breakdown with $p^g,q^h$ the shared powers.
 |---|---|---:|
 | [Same side](../partial-double-support/side-slopes/high.md) | $\max(g/k,h/\ell)<1/20$ | 42 |
 | [Same diagonal](../partial-double-support/diagonal-strips.md) | $\max(g/k,h/\ell)<1/20$ | 42 |
-| [Different sides](../asymmetric-sides/two-changes-range.md) | $\max(g/k,h/\ell)<2/51$ | 52 |
+| [Different sides](../asymmetric-sides/) | $\max(g/k,h/\ell)<1/42$ | 86 |
 | [A side and a diagonal](../mixed-lines/) | $\max(g/k,h/\ell)<1/20$ | 42 |
 
 For different sides the [one-change exclusion](../asymmetric-sides/one-change.md)
-forces two changes. The [product lower bound](../asymmetric-sides/two-change-product.md)
-and the range estimate give $2k/g-1,2\ell/h-1>50$, hence
-$k,\ell\ge26$. In each other row both exponents are at least 21.
+forces two changes. The [combined interval](../asymmetric-sides/two-change-interval.md)
+gives $AB>2^{31}$ and both slopes above 73. A smaller slope at
+most 83 would imply $AB<2^{31}$ by the
+[last strip](../asymmetric-sides/eighty-strip.md). Thus
+$k>42g$ and $\ell>42h$, giving $k,\ell\ge43$.
+
+For a side and a diagonal, use the [sign convention](../side-diagonal/#1-the-three-patterns)
+with the shared side first. Agreement of the two sides is
+[excluded](../side-diagonal/agreement-12.md). If the primitive
+side and diagonal agree, then [the slope bounds](../side-diagonal/)
+give $k>175g$ and $\ell>56h$, hence $k+\ell\ge233$.
+In each other case with both primes shared the two exponents
+are at least 21.
 Thus equality at 42 requires $(k,\ell)=(21,21)$ and
 $g=h=1$, with at least one of the two powers shared on
 the diagonal or both on the same side. These are necessary
@@ -96,7 +106,7 @@ both primes to be shared. Two cases remain.
 | Primes shared with neighbors | Upper bound for $\log\log x$ |
 | --- | ---: |
 | Both in the same gcd | [600](../double-series/height.md) |
-| Both in different gcds | [68](../asymmetric-sides/weighted-height.md) |
+| Both in different gcds | [10](../asymmetric-sides/two-change-interval.md) |
 
 Both estimates require just the seven roots on the
 three progressions through $x$, once the gcd pattern is given.

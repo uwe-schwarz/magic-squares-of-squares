@@ -59,6 +59,9 @@ In that case it has [at least 42 prime factors with multiplicity](research/progr
 A [two-exponent argument](research/single-side/lifts.md)
 rules out sharing just one prime with a neighboring corner.
 If one exponent is 1, the other is [at least 42](research/diagonal-series/forty.md).
+If the two primes are shared on different sides in coefficient
+order, [both exponents are at least 43](research/asymmetric-sides/)
+and $x<10^{6800}$.
 For this two-prime root $x$, [all remaining possibilities](research/progression-extension/two-prime-height.md)
 give **$\log\log x<780$** with natural logarithms, independently
 of the center. Every root is below $\sqrt2\,x$. The bound is too

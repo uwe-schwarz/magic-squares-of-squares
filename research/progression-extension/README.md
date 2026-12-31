@@ -72,9 +72,10 @@ opposite. The following restrictions concern the remaining cases.
   [at least one share is below one twentieth](twentieth.md).
   The [one-change exclusion](../asymmetric-sides/one-change.md)
   makes the [two-ninths bound](both-sides.md) apply to both shares.
-  Combining the [product bound](../asymmetric-sides/two-change-product.md)
-  with the [slope estimate](../asymmetric-sides/two-changes-range.md)
-  now gives $\max(g/k,h/\ell)<2/51$.
+  The [combined interval](../asymmetric-sides/two-change-interval.md)
+  gives $2^{31}<p^gq^h<2^{78}$ and $x<10^{6800}$.
+  Together with the [strip through 83](../asymmetric-sides/eighty-strip.md)
+  this gives $\max(g/k,h/\ell)<1/42$, so $k+\ell\ge86$.
   A [partial and a full power](../full-side-pair/)
   on different sides are impossible, again using just seven roots.
 * For a partial side and a partial diagonal the
@@ -86,7 +87,10 @@ opposite. The following restrictions concern the remaining cases.
   at most six fifths of the smaller.
   The [three sign cases](two-prime-height.md#2-the-mixed-case)
   together cover **all** ratios. Both shares must be
-  [below one twentieth](../mixed-lines/).
+  [below one twentieth](../mixed-lines/). Agreement of the two
+  sides is [excluded](../side-diagonal/agreement-12.md). If the
+  primitive side and the diagonal agree, the stronger bounds
+  [$k>175g$ and $\ell>56h$](../side-diagonal/) give $k+\ell\ge233$.
 * With only one nontrivial gcd, a side carrying just $p^g$ obeys
   [two exponent inequalities](partial-side.md). The
   [reciprocal determinant](../single-side/) strengthens them to

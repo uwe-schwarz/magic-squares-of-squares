@@ -38,10 +38,14 @@ bounds. With the additional midpoints the corresponding
 fixed-ratio curve has genus 49.
 
 For the remaining two-change pattern the
-[combined interval bound](two-change-interval.md) gives
+[combined interval bound](two-change-interval.md) and the
+[strip through 83](eighty-strip.md) give
 $$
-      2^{31}<AB<2^{78},\qquad 73<\min(2r-1,2s-1)<825 .
+      2^{31}<AB<2^{78},\qquad 83<\min(2r-1,2s-1)<825 .
 $$
+Indeed the interval bound first gives a minimum above 73.
+A minimum at most 83 would then force $AB<2^{31}$ by the
+last strip, contradicting the strict lower bound on $AB$.
 The [height calculation](two-change-interval.md#4-bounding-the-larger-slope-and-the-corner-root)
 also gives $\max(2r-1,2s-1)<4100$ and $x<10^{6800}$.
 This uses [local polynomials](two-changes-range.md),
