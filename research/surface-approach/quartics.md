@@ -8,6 +8,8 @@ the proper locus has **even degree at least six**, measured by the
 pullback of $\mathcal O_V(1)$. This small-degree statement has an
 elementary proof independent of any classification of low-genus
 curves. It suffices for [counting by the center](salberger.md).
+Over the rationals a [critical-fiber argument](sextics.md)
+raises the lower bound to eight.
 
 Use relatively prime real homogeneous coordinate forms of degree $r$
 on the source, without a common zero. Write $e$ for the center

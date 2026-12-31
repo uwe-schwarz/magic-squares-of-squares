@@ -149,6 +149,8 @@ $$
 $$
 since $r\ge2j$. Primitivity leaves only a common sign.
 Summing the logarithmically many intervals proves the claim.
+The separate [degree-six argument](sextics.md) improves the
+fixed-curve bound to $O_C(Y^{1/4}\log(2Y))$.
 
 ## 4. The moving curves and the residual count
 

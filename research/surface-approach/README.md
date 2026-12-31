@@ -29,6 +29,13 @@ When only the **least** root is bounded by $Y$, the
 [graph of the three ratios](least.md) gives
 $O_\epsilon(Y^{3/5+\epsilon})$ primitive grids.
 
+Over $\mathbf Q$ a [critical fiber and a pole comparison](sextics.md)
+also exclude degree six. Applying the determinant method on
+[partial progression covers](contents.md) gives a count of
+$O(Y^{1/4}\log(2Y))$ by the center root for any three
+prescribed squarefree parts of progression gcds. The estimates
+are uniform in those parts.
+
 ## Results
 
 1. Over $\mathbf C$ the covering gonality and the degree of

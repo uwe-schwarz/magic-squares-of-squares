@@ -85,6 +85,9 @@ through that corner in coefficient order. For full grids the
 [global determinant method](research/surface-approach/salberger.md)
 gives **$O_\epsilon(Y^{3/8+\epsilon})$** with center root at most
 $Y$, or with either larger side-midpoint root at most $Y$.
+For three prescribed squarefree parts of the gcds of the roots
+on three coefficient progressions, [partial covers](research/surface-approach/contents.md)
+give $O(Y^{1/4}\log(2Y))$ by the center root.
 If only the least root is bounded by $Y$, we obtain $5/8$ for
 [seven roots](research/three-squarefree-two/least.md) and **$3/5$**
 for [all nine](research/surface-approach/least.md). Thus the count
