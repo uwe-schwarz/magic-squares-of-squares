@@ -31,6 +31,11 @@ The [one-change exclusion](one-change.md) leaves only one sign
 pattern for two partial powers. The two sides must agree with
 one another and disagree with the diagonal in the sense of §1.
 This computer-assisted argument uses only the seven roots above.
+In the remaining orientation the three
+[leading square classes](leading-classes.md) are independent
+by a norm and a two-isogeny descent. This step needs no slope
+bounds. With the additional midpoints the corresponding
+fixed-ratio curve has genus 49.
 
 For the remaining two-change pattern both slopes $2r-1,2s-1$
 [exceed 50](two-changes-range.md), using the

@@ -78,8 +78,9 @@ with such a root at most $Y$ is $O_\epsilon(Y^{1/3+\epsilon})$
 for every $\epsilon>0$. With **no restriction on prime divisors**,
 there are [at most $O_\epsilon(Y^{5/8+\epsilon})$ primitive configurations](research/three-squarefree-two/five-eighths.md)
 even if we only require the seven roots on the three lines
-through that corner in coefficient order. Both results bound
-the number of possibilities and leave existence open.
+through that corner in coefficient order. For full grids,
+[opposite sides lower the exponent to $3/5$](research/three-squarefree-two/three-fifths.md).
+These counting bounds are independent of the general height bound.
 
 For all four side midpoints, [the product of their roots](research/three-primitive-characters/all-gcds.md)
 is congruent to $1$ or $-1$ modulo 24. This restriction allows

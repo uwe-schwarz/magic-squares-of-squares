@@ -44,6 +44,8 @@ with $x\le Y$ is $O_\epsilon(Y^{1/3+\epsilon})$.
 Even with no condition on the prime divisors, the
 [number of primitive septuples](../three-squarefree-two/five-eighths.md)
 of incident roots is $O_\epsilon(Y^{5/8+\epsilon})$.
+Requiring both other midpoints gives
+[$O_\epsilon(Y^{3/5+\epsilon})$ full grids](../three-squarefree-two/three-fifths.md).
 At each of the four corners the quotient by the two side gcds is
 [$\pm1$ modulo 24](../three-primitive-characters/all-gcds.md#1-results).
 

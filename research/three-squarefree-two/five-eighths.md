@@ -23,6 +23,8 @@ $p\parallel x$ shares a line with some $z_i$, the exponent drops
 to $1/2$. Each primitive full grid gives such a septuple from
 either large coefficient corner $x=c,d$, up to bounded multiplicity,
 so the first bound also counts grids with $c\le Y$.
+For full grids [a separate argument](three-fifths.md)
+gives the stronger exponent $3/5$.
 
 The key is to keep a congruence for the primes appearing in
 a signed triple product, while the omitted primes contribute
