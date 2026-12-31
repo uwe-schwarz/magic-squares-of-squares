@@ -11,6 +11,21 @@ $n,m>20$ for all nine roots. The [congruence exclusion](agreement-12.md)
 then rules out agreement of lines 1 and 2 at every height. Its
 seven-root version assumes $2n-1\ge39$.
 
+For agreement of lines 2 and 3, the [local test](agreement-23-product.md)
+gives $B>2^{33}$ with seven roots. For nine roots the proposed
+[lower slope bound](../mixed-lines/mixed_diagonal_56.md) and
+[simultaneous residue test](agreement_23_range.md) give
+$$
+         B>2^{39},\qquad 56<m<2\cdot10^6,\qquad \ln\ln x<22.
+$$
+The [alternating height recurrence](agreement_23_ratio.md)
+then gives $n>175$ and $0.8<k\log p/(\ell\log q)<1.21$.
+The upper slope bound combines [distinct Taylor pairs](agreement_23_distinct.md)
+with the finite exclusion, including [higher powers](agreement_23_power.md).
+The [adjusted operator](agreement_23_large.md) provides the prior
+height bound used in the test. The [genus-one reversal](agreement_23_side.md)
+gives an independent refinement of that prior height bound.
+
 ## 1. The three patterns
 
 When one power is shared in full, a
