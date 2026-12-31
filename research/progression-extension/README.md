@@ -41,6 +41,9 @@ For squarefree $x=7qr$, the [other shared prime](../three-squarefree-two/)
 has to be on the diagonal. With three primes and arbitrary exponents,
 the [number of grids](../three-squarefree-two/all-three.md)
 with $x\le Y$ is $O_\epsilon(Y^{1/3+\epsilon})$.
+Even with no condition on the prime divisors, the
+[number of primitive septuples](../three-squarefree-two/five-eighths.md)
+of incident roots is $O_\epsilon(Y^{5/8+\epsilon})$.
 At each of the four corners the quotient by the two side gcds is
 [$\pm1$ modulo 24](../three-primitive-characters/all-gcds.md#1-results).
 

@@ -37,7 +37,11 @@ two rows and $O_\epsilon(Y^{1/4+\epsilon})$ in the last. The
 powers to vary even with an arbitrary cofactor. The
 [projective larger sieve](all-three.md) gives a bound of
 $O_\epsilon(Y^{1/3+\epsilon})$ across **all** three-prime
-cases, allowing arbitrary partial sharing.
+cases, allowing arbitrary partial sharing. For $s\ge4$ distinct
+primes one has [the exponent $1-2/s$](universal.md#3-a-fixed-number-of-primes-in-a-full-grid)
+in place of $1/3$. With no restrictions on prime divisors
+[the exponent $5/8$](five-eighths.md) holds even for the
+seven incident roots alone.
 
 There are also height bounds with an **arbitrary cofactor**.
 For $x=Mp^kq^\ell$, with $p,q$ distinct and prime to $M$,
