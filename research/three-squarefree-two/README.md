@@ -43,6 +43,8 @@ in place of $1/3$. With no restrictions on prime divisors
 [the exponent $5/8$](five-eighths.md) holds even for the
 seven incident roots alone. For full grids, [the two pairs of
 opposite sides](three-fifths.md) improve the exponent to $3/5$.
+Counting instead by the [least root](least.md) still gives
+$5/8$, even for seven roots without the two remaining midpoints.
 
 There are also height bounds with an **arbitrary cofactor**.
 For $x=Mp^kq^\ell$, with $p,q$ distinct and prime to $M$,

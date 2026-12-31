@@ -80,6 +80,9 @@ there are [at most $O_\epsilon(Y^{5/8+\epsilon})$ primitive configurations](rese
 even if we only require the seven roots on the three lines
 through that corner in coefficient order. For full grids,
 [opposite sides lower the exponent to $3/5$](research/three-squarefree-two/three-fifths.md).
+Using the [least root as height](research/three-squarefree-two/least.md)
+still gives $5/8$. Equivalently, the count with least **entry**
+at most $M$ is $O_\epsilon(M^{5/16+\epsilon})$.
 These counting bounds are independent of the general height bound.
 
 For all four side midpoints, [the product of their roots](research/three-primitive-characters/all-gcds.md)

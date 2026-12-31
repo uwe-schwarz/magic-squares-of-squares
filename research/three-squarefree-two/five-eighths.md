@@ -25,6 +25,8 @@ either large coefficient corner $x=c,d$, up to bounded multiplicity,
 so the first bound also counts grids with $c\le Y$.
 For full grids [a separate argument](three-fifths.md)
 gives the stronger exponent $3/5$.
+The [arbitrary-order extension](least.md) keeps $5/8$
+even with $x$ the smallest of the four roots.
 
 The key is to keep a congruence for the primes appearing in
 a signed triple product, while the omitted primes contribute
