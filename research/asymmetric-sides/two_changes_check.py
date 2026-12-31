@@ -37,7 +37,7 @@ def main():
     for (lo, hi), (a, b, s) in zip(squares, strips):
         check(lo <= a <= reached < b <= hi and s <= hi)
         reached = b
-    check(reached >= 50)
+    check(reached >= 68)
     print("verified for min(rho,sigma) <=", reached)
 
 

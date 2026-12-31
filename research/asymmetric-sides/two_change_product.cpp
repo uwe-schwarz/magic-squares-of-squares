@@ -11,21 +11,21 @@
 #include <iostream>
 #include <limits>
 #include <numeric>
+#include <optional>
+#include <string_view>
 #include <vector>
 namespace {
 using Z = mpz_class;
 using I = long;
 static_assert(std::numeric_limits<I>::digits >= 63);
-constexpr I bits = 28;
+
 struct Unit {
     I c, w;
 };
 struct Power {
     I A, p, g;
 };
-Unit product(Unit x, Unit y) {
-    return {x.c * y.c + 2 * x.w * y.w, x.c * y.w + x.w * y.c};
-}
+Unit product(Unit x, Unit y) { return {x.c * y.c + 2 * x.w * y.w, x.c * y.w + x.w * y.c}; }
 Z inv(const Z &a, const Z &n) {
     Z v;
     int found = mpz_invert(v.get_mpz_t(), a.get_mpz_t(), n.get_mpz_t());
@@ -41,7 +41,7 @@ Z mod(const Z &a, const Z &n) {
 struct Place {
     I p, m;
     Z t, P, Q, e, b;
-    Place(Power a, Unit u, I precision = 0) {
+    Place(Power a, Unit u, I precision = 0, size_t needed = 288) {
         p = a.p;
         P = p;
         m = 1;
@@ -49,7 +49,7 @@ struct Place {
             while (m < precision)
                 P *= p, ++m;
         } else {
-            while (mpz_sizeinbase(P.get_mpz_t(), 2) <= 288)
+            while (mpz_sizeinbase(P.get_mpz_t(), 2) <= needed)
                 P *= p, ++m;
         }
         Q = P * P;
@@ -130,8 +130,7 @@ bool direct(const Place &loc, I k, I D, Unit x, Power b, Unit u) {
                  (4 * k * std::bit_width(static_cast<unsigned long>(loc.p)) + 27) /
                      (std::bit_width(static_cast<unsigned long>(q)) - 1));
     for (I j = h + 2; j <= max_j; j += 2) {
-        Z plus = mod(y * powmod(pi, 2 * j, M), M),
-          minus = mod(y * powmod(pi, -2 * j, M), M);
+        Z plus = mod(y * powmod(pi, 2 * j, M), M), minus = mod(y * powmod(pi, -2 * j, M), M);
         Z z = powmod(step, -j - 1, M);
         for (I i = -j - 1; i <= j + 1; i++) {
             if (z == plus || z == minus)
@@ -143,7 +142,22 @@ bool direct(const Place &loc, I k, I D, Unit x, Power b, Unit u) {
 }
 } // namespace
 
-int main() {
+// The default covers the entire original range. Larger intervals use
+// the slope restriction proved in two-changes-range.md.
+int main(int argc, char **argv) {
+    I bits = 28;
+    if (argc == 2 && std::string_view(argv[1]) == "29")
+        bits = 29;
+    else if (argc == 2 && std::string_view(argv[1]) == "30")
+        bits = 30;
+    else if (argc == 2 && std::string_view(argv[1]) == "31")
+        bits = 31;
+    else if (argc != 1) {
+        std::cerr << "usage: two_change_product [29|30|31]\n";
+        return 2;
+    }
+    const bool upper = bits > 28;
+    const I lower = upper ? (1L << (bits - 1)) : 0;
     I limit = 1L << bits, bound = (limit - 1) / 7;
     std::vector<bool> prime(bound + 1, true);
     std::vector<Power> list;
@@ -166,8 +180,7 @@ int main() {
         }
     for (auto [D, p, g] : list) {
         auto [c, w] = units[D];
-        assert(D < c && c < 3 * D && c * c - 2 * w * w == D * D &&
-               std::gcd(D, c) == 1);
+        assert(D < c && c < 3 * D && c * c - 2 * w * w == D * D && std::gcd(D, c) == 1);
     }
     I rows = 0, pairs = 0, residues = 0;
 
@@ -175,16 +188,26 @@ int main() {
     for (size_t ix = 1; ix < list.size(); ++ix) {
         auto a = list[ix];
         auto [A, p, g] = a;
+        if (A * A < lower)
+            continue;
         I k0 = (3 * g + 1) / 2;
-        Place large(a, units[A]), small(a, units[A], 2 * k0 - 1);
+        Place large(a, units[A], 0, upper ? 232 : 288);
+        std::optional<Place> small;
+        if (upper)
+            assert(large.m + 1 <= 31 * g);
+        else
+            small.emplace(a, units[A], 2 * k0 - 1);
         I count = 0;
         for (auto [B, q, h] : list) {
             I D = A * B;
             if (D >= limit || A <= B)
                 break;
-            if (p == q)
+            if (p == q || D < lower)
                 continue;
-            Test high(large, q, units[q], false), low(small, q, units[q], true);
+            Test high(large, q, units[q], false);
+            std::optional<Test> low;
+            if (small)
+                low.emplace(*small, q, units[q], true);
             ++pairs;
             // The two signs cover both orientations at q. The first prime
             // power has a fixed orientation after simultaneous conjugation.
@@ -195,12 +218,18 @@ int main() {
                 for (I i = -2; i <= 1; i++, c = product(c, {3, 2})) {
                     if (c.c >= 3 * D)
                         continue;
-                    assert(c.c > D && c.c * c.c - 2 * c.w * c.w == D * D &&
+                    assert(c.c > D && Z(c.c) * c.c - 2 * Z(c.w) * c.w == Z(D) * D &&
                            std::gcd(c.c, D) == 1);
-                    assert(high.passes(D, c));
-                    if (large.m >= 2 * k0 && !low.passes(D, c)) {
+                    if (!high.passes(D, c)) {
+                        assert(upper);
                         ++residues;
-                        assert(direct(small, k0, D, c, {B, q, h}, units[q]));
+                        Place retry(a, units[A]);
+                        assert(retry.m + 1 <= 31 * g);
+                        assert(Test(retry, q, units[q], false).passes(D, c));
+                    }
+                    if (low && large.m >= 2 * k0 && !low->passes(D, c)) {
+                        ++residues;
+                        assert(direct(*small, k0, D, c, {B, q, h}, units[q]));
                         for (I k = k0 + 1; 2 * k <= large.m; ++k) {
                             Place mid(a, units[A], 2 * k - 1);
                             if (Test(mid, q, units[q], true).passes(D, c))
@@ -218,5 +247,6 @@ int main() {
         rows += count;
     }
     std::cout << "prime-power pairs " << pairs << " traces " << rows
-              << " direct checks " << residues << "\n";
+              << (upper ? " higher precision checks " : " direct checks ") << residues
+              << "\n";
 }

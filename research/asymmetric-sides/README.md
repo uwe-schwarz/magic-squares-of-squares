@@ -37,11 +37,17 @@ by a norm and a two-isogeny descent. This step needs no slope
 bounds. With the additional midpoints the corresponding
 fixed-ratio curve has genus 49.
 
-For the remaining two-change pattern both slopes $2r-1,2s-1$
-[exceed 50](two-changes-range.md), using the
-[product lower bound](two-change-product.md).
-When both are at least $10^{10}$, the
-[reversed evaluations](reversed-jets.md) give $AB<2^{29}$.
+For the remaining two-change pattern the
+[combined interval bound](two-change-interval.md) gives
+$$
+      2^{31}<AB<2^{78},\qquad 73<\min(2r-1,2s-1)<825 .
+$$
+The [height calculation](two-change-interval.md#4-bounding-the-larger-slope-and-the-corner-root)
+also gives $\max(2r-1,2s-1)<4100$ and $x<10^{6800}$.
+This uses [local polynomials](two-changes-range.md),
+[reversed evaluations](reversed-jets.md) with
+[alternation of Taylor pairs](alternating-steps.md), and a finite
+extension of the [product lower bound](two-change-product.md).
 
 This page proves the first step for two partial powers.
 The [discriminant argument](unbounded.md) controls the cases in

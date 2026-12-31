@@ -13,8 +13,11 @@ $$
                    \quad\Longrightarrow\quad AB<2^{29}.}           \tag{1}
 $$
 In particular this estimate uses no additional midpoints. The
-complementary [lower bound](two-change-product.md) by itself
-excludes products only up to $2^{28}$.
+complementary [original lower bound](two-change-product.md) by
+itself excludes products only up to $2^{28}$. The
+[refined estimates](reversed-threshold.md) and
+[extended finite check](two-change-interval.md) together
+exclude the entire range $\min(\rho,\sigma)\ge32768$.
 
 The [optional arithmetic checks](reversed_jets.gp) cover the reversal,
 level counts, Gram determinants and numerical margins.

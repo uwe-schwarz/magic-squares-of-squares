@@ -163,9 +163,9 @@ limit. The preliminary generator search has $b^2,2d^2$ at most
 twice that limit. The adjustments in (3) and their intermediates
 use at most four factors of $\eta$ in either embedding, even
 including the final unused update. Their numerator coordinates
-are below $2^{12}D$ in absolute value. The norm is evaluated
-only after the trace cutoff, when $c<3D$ and $2w^2<9D^2$.
-All these operations fit the stated type.
+are below $2^{12}D$ in absolute value. All these operations fit
+the stated type. The final norm check for the trace uses GMP
+to allow the [larger product intervals](two-change-interval.md).
 
 Compile with assertions enabled from the repository root.
 OpenMP is optional. The executable verifies every pair
