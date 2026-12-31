@@ -14,7 +14,9 @@ The same exponent applies with either of the two largest
 [coefficient corner roots](../progression-extension/) as height
 since $d<\sqrt2\,c$. The argument uses the four sides in that
 order. For comparison, [seven roots alone](five-eighths.md)
-give the exponent $5/8$.
+give the exponent $5/8$. An independent
+[bound from the surface](../surface-approach/salberger.md)
+gives $3/8$ for full grids.
 
 For a side joining roots $x,z$, write $D=(x,z)$. The key point
 is that the gcd $E$ on the **opposite side** restricts the direction

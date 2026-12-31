@@ -19,6 +19,13 @@ degree below includes the roots, even if the entries are rational.
 A triple means one of the eight rows, columns or diagonals in
 **coefficient** order.
 
+## Counting by the center
+
+The [global determinant method](salberger.md) gives at most
+$O_\epsilon(Y^{3/8+\epsilon})$ primitive proper grids with center
+root at most $Y$. This uses the section calculation below and a
+[direct argument for rational curves through degree five](quartics.md).
+
 ## Results
 
 1. Over $\mathbf C$ the covering gonality and the degree of

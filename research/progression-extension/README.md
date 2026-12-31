@@ -45,7 +45,10 @@ Even with no condition on the prime divisors, the
 [number of primitive septuples](../three-squarefree-two/five-eighths.md)
 of incident roots is $O_\epsilon(Y^{5/8+\epsilon})$.
 Requiring both other midpoints gives
-[$O_\epsilon(Y^{3/5+\epsilon})$ full grids](../three-squarefree-two/three-fifths.md).
+[$O_\epsilon(Y^{3/5+\epsilon})$ full grids](../three-squarefree-two/three-fifths.md)
+by the opposite sides, and
+[$O_\epsilon(Y^{3/8+\epsilon})$](../surface-approach/salberger.md)
+by the geometry of the surface.
 At each of the four corners the quotient by the two side gcds is
 [$\pm1$ modulo 24](../three-primitive-characters/all-gcds.md#1-results).
 

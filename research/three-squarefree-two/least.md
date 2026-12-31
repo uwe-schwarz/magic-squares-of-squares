@@ -23,7 +23,7 @@ and every common prime of the seven roots divides both missing
 roots. Thus the number of primitive grids with **least entry**
 at most $M$ is at most $M^{5/16}\mathcal B(M)$, with no cutoff
 on the center. For comparison, bounding the **greatest entry**
-by $M$ gives [the exponent $3/10$](three-fifths.md).
+by $M$ gives [the exponent $3/16$](../surface-approach/salberger.md).
 
 ## 1. Polynomial size suffices
 
