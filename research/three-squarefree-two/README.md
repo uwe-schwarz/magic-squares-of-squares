@@ -47,7 +47,10 @@ The [surface estimate](../surface-approach/salberger.md)
 lowers it to $3/8$.
 Counting instead by the [least root](least.md) gives $5/8$
 for seven roots and [a separate argument](../surface-approach/least.md)
-gives $3/5$ for full grids.
+gives $3/5$ for full grids. When the [signed triple product](triple.md)
+has prescribed denominator $L$, the [three pair products](product-fibers.md)
+give at most $\mathcal B(Y)(1+Y^{1/3}/L^{7/9})$ septuples,
+where $\mathcal B(Y)=\exp(O(\log Y/\log\log(3Y)))$.
 
 There are also height bounds with an **arbitrary cofactor**.
 For $x=Mp^kq^\ell$, with $p,q$ distinct and prime to $M$,

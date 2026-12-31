@@ -19,7 +19,7 @@ degree below includes the roots, even if the entries are rational.
 A triple means one of the eight rows, columns or diagonals in
 **coefficient** order.
 
-## Counting by the center
+## Counting by one root
 
 The [global determinant method](salberger.md) gives at most
 $O_\epsilon(Y^{3/8+\epsilon})$ primitive proper grids with center
@@ -33,8 +33,11 @@ Over $\mathbf Q$ a [critical fiber and a pole comparison](sextics.md)
 also exclude degree six. Applying the determinant method on
 [partial progression covers](contents.md) gives a count of
 $O(Y^{1/4}\log(2Y))$ by the center root for any three
-prescribed squarefree parts of progression gcds. The estimates
-are uniform in those parts.
+prescribed squarefree parts of progression gcds. Combining the
+[partial covers with the ratio graph](least-contents.md) gives
+the same bound by the least root when the product of any five
+of these parts is at most $Y^{1/24}$. The estimates are uniform
+in those parts.
 
 ## Results
 

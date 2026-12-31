@@ -15,8 +15,8 @@ with least entry at most $M$ is
 [$O_\epsilon(M^{5/16+\epsilon})$](../three-squarefree-two/least.md).
 For full grids, [the graph of the ratios](../surface-approach/least.md)
 gives $O_\epsilon(M^{3/10+\epsilon})$.
-It uses the seven-root height theorem below
-and a Pell recurrence. The [scanner](least_scan.cpp) and a separate
+The seven-root search uses the height theorem below and a Pell
+recurrence. The [scanner](least_scan.cpp) and a separate
 [counting program](least_counts.py) agree on 596,402,905 possible
 least roots above one, with 7,396,610,923 starting points in total.
 

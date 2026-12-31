@@ -25,7 +25,10 @@ to a bound for the 2-rank of a particular cubic class group in §2.
 **That bound is open here.** Section 3 states separate consequences
 conditional on two recent global inputs. For a count ordered by
 $x$ rather than fixed $h$, [the fourth-power argument](five-eighths.md)
-avoids both inputs and the cubic class group.
+avoids both inputs and the cubic class group. For $x\le Y$ and
+prescribed denominator $L$ of $h$, [all three pair products](product-fibers.md)
+give the unconditional bound
+$\mathcal B(Y)(1+Y^{1/3}/L^{7/9})$ even when $x$ is the least root.
 
 ## 1. A genus-two model over the rationals
 

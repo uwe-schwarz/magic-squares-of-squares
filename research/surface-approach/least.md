@@ -14,7 +14,9 @@ Thus the count with least **entry** at most $M$ is
 $O_\epsilon(M^{3/10+\epsilon})$ for every $\epsilon>0$.
 This improves the [seven-root exponent](../three-squarefree-two/least.md).
 The [center-root estimate](salberger.md) is stronger when
-one bounds the center instead.
+one bounds the center instead. With a condition on five
+progression gcds, the [partial covers](least-contents.md)
+give $O(Y^{1/4}\log(2Y))$ by the least root alone.
 
 We combine an arithmetic estimate with Salberger's determinant
 method on a different projective model. The arithmetic estimate

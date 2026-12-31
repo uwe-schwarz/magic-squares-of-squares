@@ -78,22 +78,34 @@ For a squarefree root $7qr$, [one prime is shared on the diagonal](research/thre
 For **any** three distinct prime divisors, with arbitrary positive
 exponents, [the number of primitive grids](research/three-squarefree-two/all-three.md)
 with such a root at most $Y$ is $O_\epsilon(Y^{1/3+\epsilon})$
-for every $\epsilon>0$. With **no restriction on prime divisors**,
-there are [at most $O_\epsilon(Y^{5/8+\epsilon})$ primitive configurations](research/three-squarefree-two/five-eighths.md)
-even if we only require the seven roots on the three lines
-through that corner in coefficient order. For full grids the
-[global determinant method](research/surface-approach/salberger.md)
-gives **$O_\epsilon(Y^{3/8+\epsilon})$** with center root at most
-$Y$, or with either larger side-midpoint root at most $Y$.
-For three prescribed squarefree parts of the gcds of the roots
-on three coefficient progressions, [partial covers](research/surface-approach/contents.md)
-give $O(Y^{1/4}\log(2Y))$ by the center root.
-If only the least root is bounded by $Y$, we obtain $5/8$ for
-[seven roots](research/three-squarefree-two/least.md) and **$3/5$**
-for [all nine](research/surface-approach/least.md). Thus the count
-of primitive grids with least **entry** at most $M$ is
-$O_\epsilon(M^{3/10+\epsilon})$.
-These counting bounds are independent of the general height bound.
+for every $\epsilon>0$.
+
+**Counting by one root.** Write $a<b<c<d$ for the four
+side-midpoint roots in increasing order. Each row gives an
+upper bound $O_\epsilon(Y^{\theta+\epsilon})$ for the number of
+primitive grids when just the indicated root is at most $Y$.
+There is no condition on the prime factors, and these bounds are
+independent of the general height theorem.
+
+| Root bounded by $Y$ | Exponent $\theta$ | Argument |
+| --- | ---: | --- |
+| $a$, the least root in the grid | $3/5$ | [Height of the three ratios](research/surface-approach/least.md) |
+| $b$ | $1/2$ | [Midpoint gap and center bound](research/surface-approach/salberger.md) |
+| $c$, $d$ or the center root | $3/8$ | [Global determinant method](research/surface-approach/salberger.md) |
+
+Thus a bound $M$ on the least **entry** gives
+$O_\epsilon(M^{3/10+\epsilon})$ grids. Even when only the seven
+roots on the three coefficient progressions through one corner
+are required, [bounding that corner root](research/three-squarefree-two/least.md)
+by $Y$ gives $O_\epsilon(Y^{5/8+\epsilon})$ configurations.
+
+The gcds of the roots on the eight coefficient progressions give
+stronger estimates. With three prescribed squarefree parts of
+these gcds, [partial covers](research/surface-approach/contents.md)
+give $O(Y^{1/4}\log(2Y))$ grids by the center root. The same count
+holds by the [least root](research/surface-approach/least-contents.md)
+if the product of the squarefree parts of any five such gcds
+is at most $Y^{1/24}$.
 
 For all four side midpoints, [the product of their roots](research/three-primitive-characters/all-gcds.md)
 is congruent to $1$ or $-1$ modulo 24. This restriction allows

@@ -42,6 +42,8 @@ sizes. Indeed $\alpha_3=3/16$, and at most
 $Z(1+\log Z)^2$ ordered triples of positive integers have product
 at most $Z$, by summing over the first two integers. There are
 only $\binom83$ choices of the progressions.
+The [least-root version](least-contents.md) uses the same covers
+with a second projective embedding to remove the center cutoff.
 
 ## 1. Integral coordinates for the selected progressions
 

@@ -32,7 +32,9 @@ The key is to keep a congruence for the primes appearing in
 a signed triple product, while the omitted primes contribute
 a fourth power in an imaginary quadratic ring. We do not need
 a uniform bound for points on the [genus-two curve](triple.md),
-or a finiteness theorem for full grids.
+or a finiteness theorem for full grids. A [symmetric version](product-fibers.md)
+combines all three pairs and counts by the denominator of the
+signed product, including arbitrary prime powers in the congruences.
 
 ## 1. Choosing the product
 

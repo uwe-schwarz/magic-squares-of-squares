@@ -14,6 +14,11 @@ In particular the count with center **entry** at most $M$ is
 $O_\epsilon(M^{3/16+\epsilon})$ for every $\epsilon>0$.
 The same root exponent applies when bounding either of the two
 largest coefficient corner roots $c,d$, since $e<c<d<\sqrt2 e$.
+For the second smallest coefficient corner root $b\le Y$, the
+[midpoint gap](../progression-extension/) gives $19d^3<b^4$.
+Applying the center estimate at $Y^{4/3}$ therefore gives
+$Y^{1/2}\mathcal B(Y)$ grids. For the [least root](least.md)
+a different argument gives $Y^{3/5}\mathcal B(Y)$.
 
 We use Salberger's global determinant method and a short
 [exclusion of rational maps of degree at most five](quartics.md).
