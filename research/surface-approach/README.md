@@ -21,6 +21,10 @@ A triple means one of the eight rows, columns or diagonals in
 
 ## Counting by one root
 
+**Next step for review.** [Combine the eight progression maps](next.md)
+to exploit large gcds on the same surface. The proposed calculation
+targets a center-root exponent of $37/100$ without the global height bound.
+
 The [global determinant method](salberger.md) gives at most
 $O_\epsilon(Y^{3/8+\epsilon})$ primitive proper grids with center
 root at most $Y$. This uses the section calculation below and a

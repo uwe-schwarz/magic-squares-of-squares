@@ -14,15 +14,19 @@ and reproducible searches concerning the classical open problem:
 > he does not claim authorship of the mathematical results. Nothing here has
 > been peer reviewed.
 
+**Next research step.** [Check the geometric argument using all eight
+progressions](research/surface-approach/next.md). Dividing each triple of
+roots by its own gcd may lower the height enough to improve the count by
+the center root. The [first open case](research/surface-approach/next.md#where-the-next-improvement-stalls)
+has eight gcds of comparable size.
+
+[Current results](#current-results) · [Research index](#start-here) · [Reproduce the checks](#reproduce-the-checks)
+
 ![The Parker Square: seven line sums are 3051, while one diagonal is 4107 and several squares repeat](assets/parker-square.svg)
 
 *The actual Parker Square: all six rows and columns and one diagonal sum to
 `3051`; the other diagonal sums to `4107`, and three entries are repeated.
 Almost magic is still a respectable distance from magic.*
-
-The repository is deliberately broader than its first result. Future work on
-constructions, obstructions, geometric reformulations, and computational
-searches can live here without changing the project identity.
 
 ## Current results
 
